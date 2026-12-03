@@ -1,0 +1,28 @@
+name: Build ShoxAuth
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Maven build
+        run: mvn -B package
+
+      - name: Jar faylni yuklash
+        uses: actions/upload-artifact@v4
+        with:
+          name: ShoxAuth-jar
+          path: target/*.jar
