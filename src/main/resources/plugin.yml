@@ -1,0 +1,17 @@
+name: ShoxAuth
+version: 1.0.0
+main: uz.shox.auth.ShoxAuth
+api-version: '1.20'
+description: Register -> Login -> avtomatik /spawn
+commands:
+  login:
+    aliases: [l]
+    description: Hisobga kirish
+  register:
+    aliases: [reg]
+    description: Ro'yxatdan o'tish
+  shoxauth:
+    description: Admin buyruqlari
+permissions:
+  shoxauth.admin:
+    default: op

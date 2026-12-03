@@ -1,0 +1,38 @@
+# ===== ShoxAuth sozlamalari =====
+timeout: 60                # soniya, shundan keyin kick
+max-login-attempts: 3
+min-password-length: 6
+
+# Kirgandan / ro'yxatdan o'tgandan keyin avtomatik spawn
+spawn:
+  command: "spawn"         # bo'sh qoldirsangiz to'g'ridan-to'g'ri teleport qiladi
+  run-as: player           # player yoki console (console: "spawn %player%" yozing)
+  delay-ticks: 5
+  # buyruq ishlamasa /shoxauth setspawn joyiga (yoki dunyo spawniga) teleport qilinadi
+
+# Auth'dan oldin ishlatish mumkin bo'lgan buyruqlar
+allowed-commands: [login, l, register, reg]
+
+messages:
+  prefix: "&5✦ &f"
+  register-prompt: "Avval ro'yxatdan o'ting: &d/register <parol> <parol>"
+  login-prompt: "Parolingizni kiriting: &d/login <parol>"
+  title-register: "&d&lRO'YXATDAN O'TING"
+  title-login: "&d&lHISOBGA KIRING"
+  subtitle-register: "&7/register <parol> <parol>"
+  subtitle-login: "&7/login <parol>"
+  bossbar: "&d%action &7· &f%s &7soniya qoldi"
+  register-ok: "&a✔ Ro'yxatdan o'tdingiz! Spawnga yuborilmoqdasiz..."
+  login-ok: "&a✔ Muvaffaqiyatli kirdingiz! Spawnga yuborilmoqdasiz..."
+  not-registered: "&cSiz hali ro'yxatdan o'tmagansiz! Avval &d/register <parol> <parol>"
+  already-registered: "&cSiz allaqachon ro'yxatdan o'tgansiz! Kirish uchun &d/login <parol>"
+  already-authed: "&cSiz allaqachon tizimdasiz."
+  usage-register: "&cTo'g'ri yozing: &d/register <parol> <parol>"
+  usage-login: "&cTo'g'ri yozing: &d/login <parol>"
+  mismatch: "&cParollar bir xil emas!"
+  password-short: "&cParol kamida %min% ta belgidan iborat bo'lsin!"
+  wrong-password: "&cParol noto'g'ri! (%left% ta urinish qoldi)"
+  kick-wrong: "&cParolni ko'p marta xato kiritdingiz!"
+  kick-timeout: "&cVaqt tugadi! Qayta kirib, hisobingizga kiring."
+  blocked: "&cAvval hisobingizga kiring!"
+  error: "&cXatolik yuz berdi, qayta urinib ko'ring."
